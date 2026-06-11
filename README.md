@@ -1,5 +1,4 @@
 ﻿# Todo--app-android
-# Todo App Android
 
 A simple Task Manager Android application built using Kotlin and Jetpack Compose.
 
